@@ -1,0 +1,10 @@
+= Welcome to the gastos wiki! =
+== Header 2 ==
+=== Header 3 ===
+**__gytryr__**# # #
+class A :+1:  
+
+
+    class A : public b
+    {
+    };
